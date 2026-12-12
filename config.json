@@ -1,0 +1,10 @@
+{
+  "adsEnabled": true,
+  "bannerEnabled": true,
+  "interstitialEnabled": true,
+  "interstitialIntervalSec": 180,
+  "dailyInterstitialCap": 6,
+  "rewardedEnabled": true,
+  "appOpenEnabled": false,
+  "noticeMessage": null
+}
